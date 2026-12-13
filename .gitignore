@@ -1,0 +1,6 @@
+best-fishing-game-20261213-1200-kit/
+out/
+*.bundle
+bundle*.json
+node_modules/
+.DS_Store
